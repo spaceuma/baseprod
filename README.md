@@ -6,6 +6,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10-blue)](requirements.txt)
 
+>[!WARNING]
+>**End-of-Year Scheduled Downtime:** The [BASEPROD dataset](https://doi.org/10.57780/esa-xxd1ysw) will be offline from **22 December 2026 to 3 January 2027** (resuming **4 January**). Thank you for your patience and understanding!
+
 These scripts were used to prepare [BASEPROD: The Bardenas Semi-Desert Planetary Rover Dataset](https://doi.org/10.1038/s41597-024-03881-1).
 The code is released under the [MIT License](LICENSE).
 
@@ -13,7 +16,7 @@ Authors:
 
 - Levin Gerdes [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-7648-8928)
 - Hugo Leblond [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0009-2745-0988)
-- Rául Castilla Arquillo [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0003-4203-8069)
+- Raúl Castilla Arquillo [![orcid](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0003-4203-8069)
 - Joaquín Ortega Cortés
 - Felix Wilting
 
